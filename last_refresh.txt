@@ -1,1 +1,1 @@
-Last refresh: 2026-12-24 — bash-wifi-info
+Last refresh: 2026-12-25 — js-bmi-calculator
